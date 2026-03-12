@@ -1,0 +1,15 @@
+rasa==3.6.4
+rasa-sdk==3.4.1
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+asyncpg==0.27.0
+psycopg2-binary==2.9.7
+langdetect==1.0.9
+python-multipart==0.0.6
+pydantic==1.10.11
+requests==2.31.0
+pyttsx3==2.90
+vosk==0.3.45
+soundfile==0.12.1
+aiofiles==23.1.0
+python-dotenv==1.0.0

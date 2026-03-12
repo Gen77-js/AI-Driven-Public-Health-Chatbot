@@ -1,0 +1,16 @@
+first
+uvicorn main:app --reload --port 8000  
+
+second frontend folder
+ npm run dev
+
+third
+rasa run actions
+
+fourth
+ rasa run --model "C:\Users\vs111\Desktop\multilingual-public-health-bot\models\20250913-155626-one-peach.tar.gz" --enable-api --cors "*"
+
+last
+
+
+streamlit run admin_dashboard.py

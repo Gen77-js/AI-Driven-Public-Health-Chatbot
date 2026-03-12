@@ -1,0 +1,51 @@
+{
+  "lookup": {
+    "rules": {
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_doctor_help\"}}]": "action_handle_query",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_doctor_help\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_doctor_help\"}}]": "action_proactive_monitor",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_doctor_help\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_doctor_help\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_doctor_help\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_outbreak_alerts\"}}]": "action_handle_query",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_outbreak_alerts\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_outbreak_alerts\"}}]": "action_proactive_monitor",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_outbreak_alerts\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_outbreak_alerts\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_outbreak_alerts\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_general_health_tips\"}}]": "action_handle_query",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_general_health_tips\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_general_health_tips\"}}]": "action_proactive_monitor",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_general_health_tips\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_general_health_tips\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_general_health_tips\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"nlu_fallback\"}}]": "action_default_fallback",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"nlu_fallback\"}}, {\"prev_action\": {\"action_name\": \"action_default_fallback\"}, \"user\": {\"intent\": \"nlu_fallback\"}}]": "action_proactive_monitor",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"nlu_fallback\"}}, {\"prev_action\": {\"action_name\": \"action_default_fallback\"}, \"user\": {\"intent\": \"nlu_fallback\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"nlu_fallback\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_treatment\"}}]": "action_handle_query",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_treatment\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_treatment\"}}]": "action_proactive_monitor",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_treatment\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_treatment\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_treatment\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_emergency\"}}]": "action_handle_query",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_emergency\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_emergency\"}}]": "action_proactive_monitor",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_emergency\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_emergency\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_emergency\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_detect_language\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prevention\"}}]": "action_handle_query",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prevention\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_prevention\"}}]": "action_proactive_monitor",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prevention\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_prevention\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_prevention\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}]": "action_handle_query",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}]": "action_proactive_monitor",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_vaccination_schedule\"}}]": "action_handle_query",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_vaccination_schedule\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_vaccination_schedule\"}}]": "action_proactive_monitor",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_vaccination_schedule\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_vaccination_schedule\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_vaccination_schedule\"}}]": "action_listen"
+    },
+    "rule_only_slots": [],
+    "rule_only_loops": [],
+    "rules_for_loop_unhappy_path": {},
+    "rules_not_in_stories": [
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_treatment\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prevention\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_prevention\"}}]",
+      "predicting default action with intent back",
+      "predicting default action with intent restart",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_disease_symptoms\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_treatment\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_treatment\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prevention\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_prevention\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_prevention\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prevention\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_treatment\"}}, {\"prev_action\": {\"action_name\": \"action_handle_query\"}, \"user\": {\"intent\": \"ask_treatment\"}}, {\"prev_action\": {\"action_name\": \"action_proactive_monitor\"}, \"user\": {\"intent\": \"ask_treatment\"}}]",
+      "predicting default action with intent session_start"
+    ]
+  }
+}

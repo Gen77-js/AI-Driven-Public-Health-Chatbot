@@ -1,0 +1,66 @@
+{
+  "type": "MaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "ask_doctor_help": 0,
+        "ask_emergency": 1,
+        "ask_general_health_tips": 2,
+        "ask_nearby_clinics": 3,
+        "ask_outbreak_alerts": 4,
+        "ask_prevention": 5,
+        "ask_symptoms": 6,
+        "ask_vaccination_schedule": 7,
+        "back": 8,
+        "fallback": 9,
+        "goodbye": 10,
+        "greet": 11,
+        "nlu_fallback": 12,
+        "out_of_scope": 13,
+        "report_outbreak_like_queries": 14,
+        "restart": 15,
+        "session_start": 16,
+        "thanks": 17
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "action_handle_query": 13,
+        "action_send_sms_whatsapp": 14,
+        "action_detect_language": 15,
+        "action_voice_tts": 16,
+        "action_proactive_monitor": 17,
+        "utter_ask_location": 18,
+        "utter_default": 19,
+        "utter_goodbye": 20,
+        "utter_greet": 21,
+        "utter_nearby_clinics": 22,
+        "utter_prevention_info": 23,
+        "utter_symptoms_info": 24,
+        "utter_vaccination_info": 25
+      },
+      "entities": {
+        "date": 0,
+        "disease": 1,
+        "location": 2
+      },
+      "slots": {},
+      "active_loop": {}
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

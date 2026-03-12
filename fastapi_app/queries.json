@@ -1,0 +1,290 @@
+[
+  {
+    "id": "dengue-lko-001",
+    "user_id": "user",
+    "lang": "en",
+    "query": "I think I have dengue, what are the symptoms?",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "dengue-lko-002",
+    "user_id": "user",
+    "lang": "en",
+    "query": "Feeling very weak and feverish, could it be dengue?",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "dengue-lko-003",
+    "user_id": "user",
+    "lang": "en",
+    "query": "What are the warning signs of dengue?",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "dengue-lko-004",
+    "user_id": "user",
+    "lang": "en",
+    "query": "High fever and headache since 2 days, could this be dengue?",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "dengue-lko-005",
+    "user_id": "user",
+    "lang": "en",
+    "query": "I have joint pain and rash, is it dengue?",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "dengue-lko-006",
+    "user_id": "user",
+    "lang": "en",
+    "query": "Could my persistent vomiting be a sign of dengue?",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "dengue-lko-007",
+    "user_id": "user",
+    "lang": "en",
+    "query": "What are early dengue symptoms? I am feeling unwell",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "dengue-lko-008",
+    "user_id": "user",
+    "lang": "en",
+    "query": "I might have dengue, what should I look for?",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "dengue-lko-009",
+    "user_id": "user",
+    "lang": "en",
+    "query": "Sudden high fever and fatigue , could this be dengue?",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "dengue-lko-010",
+    "user_id": "user",
+    "lang": "en",
+    "query": "I am worried I might have dengue, what are the symptoms?",
+    "response": "",
+    "source": "kb",
+    "location": "Lucknow"
+  },
+  {
+    "id": "bd182969-76db-478a-a6a6-8ddcecc44717",
+    "user_id": "user",
+    "lang": "en",
+    "query": "mere ko dengue hua hai uske symptoms batao",
+    "response": "**देंगू के सामान्य लक्षण**  \n(नोट: यह जानकारी केवल सामान्य ज्ञान के लिये है। यदि आपको गंभीर लक्षण दिखाई दें तो तत्काल किसी चिकित्सक से मिलें।)\n\n| समय | लक्षण |\n|------|------|\n| **प्रारंभिक 2–7 दिन** | - अचानक तेज बुखार (38–40 °C) के साथ  <br/>- सिरदर्द (आमतौर पर आँखों के पीछे)  <br/>- मांसपेशियों और जोड़ों में तेज दर्द (अक्सर \"हड्डी तोड़ देने वाला दर्द\")  <br/>- बुखार के साथ तेज धँसी हुई लाल धब्बे (पित्त)  <br/>- हल्का खाँसी या नाक बहना  <br/>- सुबह की थकान, उनींदापन |\n| **दूसरा चरण (4–7 दिन)** | - बुखार में अचानक गिरावट, फिर से बुखार लौट सकता है (आमतौर पर 48–72 घंटे पश्चात)  <br/>- त्वचा पर चकत्ते बढ़ सकते हैं  <br/>- पेट में हल्का असहजता  <br/>- सूजन, नाक/गाल में लालिमा |\n| **तीसरा चरण (यदि कोई जटिलता)** | - तीव्र पेट दर्द, बार-बार उल्टी (गंभीर)  <br/>- लगातार उल्टी, बुखार में कमी न होना  <br/>- गर्भाशय का सूजन या रक्तस्राव के संकेत (जैसे **नेत्र, दाँत, नाक से** रक्तस्राव)  <br/>- पतली नाक, हल्का रक्तस्राव (सलीके, या नाक)  <br/>- चक्कर, धुंधली दृष्टि, हृदय गति तेज होना  <br/>- अचानक नीला या गहरे रंग का त्वचा (आँख, मुंह, चेहरे), श्वास लेने में कठिनाई, तेज साँस लेना, या कोमल मस्तिष्क की हलचल |\n\n> **किसी भी “warning signs” पर तुरंत डॉक्टर से संपर्क करें**  \n> - तेज पेट दर्द  \n> - लगातार उल्टी  \n> - गहरा/नीला रंग त्वचा  \n> - धीरे‑धीरे गिरती हुई रक्तचाप  \n> - रक्तस्राव (नाक, मुँह, जिगर)  \n> - साँस लेने में कठिनाई  \n\n**सामान्य देखभाल**  \n- पर्याप्त तरल पदार्थ पिएँ (पानी, नारंगी का रस, नारियल पानी, या इलेक्ट्रोलाइट समाधान)  \n- आराम करें (स्ट्रेस कम करने के लिये हल्का परिवेश)  \n- चिकित्सकीय परामर्श के बिना किसी दवाइयों (विशेषकर NSAIDs जैसे इबुप्रोफेन या एस्पिरिन) का सेवन न करें – ये रक्तस्राव के खतरे को बढ़ा सकती हैं।  \n- प्रत्यक्ष सूरज की रोशनी से बचें, हल्का कपड़ा पहनें।  \n\n**कब डॉक्टर के पास जाएँ?**  \n- 48–72 घंटे के बाद बुखार वापस आ जाए  \n- किसी भी “warning sign” का अनुभव हो  \n- यदि आप गर्भवती हैं, बुजुर्ग हैं, या पहले से कोई चिकित्सकीय समस्या है  \n- यदि आप गंभीर श्वसन या हृदय सम्बन्धी जटिलता महसूस करते हैं  \n\n> याद रखें: यह जानकारी केवल किसी भी चिकित्सीय स्थिति के बारे में सामान्य जानकारी के लिए है। वास्तविक निदान, उपचार, और प्रबंधन के लिए अपने डॉक्टर या स्वास्थ्य केंद्र से संपर्क करना अनिवार्य है।",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "40321ac2-1166-478a-8e19-898a552d6913",
+    "user_id": "user",
+    "lang": "en",
+    "query": "i have dengue ?",
+    "response": "I’m really sorry you’re dealing with this. Dengue can feel overwhelming, and it’s best to get professional help as soon as possible. Here’s a quick rundown of what to watch for and what you might consider doing right now:\n\n| Symptom / Warning | Why it matters | What to do |\n|-------------------|----------------|------------|\n| **Severe abdominal pain or persistent vomiting** | Can signal internal bleeding or organ distress | Seek emergency care or call your local ambulance number |\n| **Sudden rapid heartbeat or high pulse (over 110 beats/min)** | May indicate shock; a medical emergency | Get to the nearest ED right away |\n| **Bleeding from gums or nose; easy bruising or unexplained bruises** | Signs of decreased clotting ability | Contact a doctor; you might need clotting support |\n| **Persistent high fever (≥ 39 °C / 102 °F)** that doesn’t drop even with fever‑reducers | Your body may be fighting a severe infection | Make an appointment with a care provider; fever is a major risk factor |\n| **Weakness, drowsiness, irritability, or difficulty breathing** | Possible Organ Damage / Dengue Shock Syndrome | Go to the emergency department immediately |\n| **Dark urine, decreased urine output, or swelling** | Kidney or fluid shifts | Hydrate (if you can) and seek care quickly |\n\n### Immediate practical steps\n\n1. **Stay hydrated** – sip water or oral rehydration solutions (ORS). Avoid sugary drinks or caffeine, and stay away from aspirin or ibuprofen unless a doctor says it’s safe (acetaminophen is usually preferred).\n2. **Rest** – give your body the energy it needs to fight off the virus.\n3. **Monitor temperature and symptoms** – keep a simple diary: notes on fever, pain, vomiting, blood, etc. This will help healthcare providers.\n4. **Avoid activities that increase bleeding risk** – no heavy lifting, no contact sports, and be gentle during light exercises.\n5. **Know your background** – if you had a flu vaccine, past dengue infections, or allergies, have that information ready for the doctor's visit.\n6. **Call or visit a healthcare professional** – a primary care doctor, urgent care center, or local health clinic should be able to evaluate and monitor you. If you’re in an area with dengue outbreaks, local health authorities are often prepared to prompt immediate care.\n\n### When to go to the emergency department\n\nIf any of the following pop up **at any moment**:\n- **Severe abdominal pain** that worsens\n- **Vomiting blood or coffee‑ground‑like vomitus**\n- **Bleeding that doesn’t stop** (nosebleeds, gums, or blood in stool/urine)\n- **Rapid breathing or \"fast\" pulse** > 120\n- **Confusion or loss of consciousness**\n\n… go to the ER, call emergency services, or tell a family member what’s happening.\n\n---\n\n#### Next Steps\n\n- **Schedule a check‑in with a healthcare provider** as soon as you can. Many clinics offer telehealth windows for dengue patients and can advise on timing for in‑person visits.\n- **Get a blood test** if feasible; it confirms dengue and helps rule out other infections (like malaria or typhoid). The test results will also gauge severity.\n- **Discuss medication** – in most dengue cases, paracetamol (acetaminophen) is safe for fever and pain; NSAIDs can worsen bleeding risk unless your doctor says otherwise.\n\n---\n\n#### Quick reminders\n\n- **You’re not alone** – dengue is common in many tropical regions. It often passes after a week or two, but it’s the risk window that counts.\n- **Peer support helps** – consider reaching out to a friend or family member to keep you company and monitor your condition. They can help call for help if needed.\n- **Follow up** – even if it feels fine after a few days, a follow‑up is essential to ensure you’re not heading into a warning phase.\n\n**If you’re experiencing any of the red‑flag symptoms or just feel uncertain, don’t wait. Seek medical care immediately.**\n\nPlease let me know if you have more questions or need help finding a local clinic. I'm here to help!",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "46533417-3400-46cd-aab7-7e8c2ce7a8fb",
+    "user_id": "user",
+    "lang": "en",
+    "query": "dengue",
+    "response": "## Dengue – A Quick Reference Guide\n\n| Topic | Key Points |\n|-------|------------|\n| **What is it?** | Dengue fever, also called “break‑fever,” is a viral illness transmitted by *Aedes* mosquitoes (most often *Aedes aegypti* and *Aedes albopictus*). |\n| **Virus** | Four antigenically distinct dengue virus serotypes (DENV‑1 to DENV‑4). |\n| **Transmission** | Bite of an infected *Aedes* mosquito → the virus replicates in the human host → virus circulates in the bloodstream → mosquito becomes infectious after a 7–10 day extrinsic incubation period. |\n| **Where it occurs** | Tropical and subtropical regions of the world: Southeast Asia, Latin America, Africa, the Caribbean, parts of the Pacific and South America. Travel to these areas is a common exposure risk. |\n| **Incubation** | 3–14 days (average 4–7 days). |\n\n---\n\n### Clinical Syndromes\n\n| Stage | Typical Duration | Common Features |\n|-------|-----------------|-----------------|\n| **Incubation** | 3–14 days | Often asymptomatic |\n| **Acute (febrile)** | 2–7 days | • Sudden fever (up to 40 °C) <br>• Severe headache, retro‑orbital pain (\"eye ache\") <br>• Myalgia, arthralgia (sometimes called “break‑bone fever”) <br>• Nausea, vomiting, rash (petechial or maculopapular) <br>• Fatigue, malaise |\n| **Critical (hemorrhagic or shock)** | 3–7 days within or just after the first week | • Plasma leakage → pleural effusion, ascites <br>• Capillary fragility → bleeding (gum, nose, petechiae) <br>• Hemorrhagic manifestations (rash, bruises, internal bleeding) <br>• Dengue shock syndrome (rapid onset hypotension, weak pulse) |\n| **Recovery** | 4–10 days (some weeks of fatigue) | Gradual normalization of vitals, gradual return of appetite and activity |\n\n> **Important:** *Not all cases become “hemorrhagic”*; classical dengue can be mild/ moderate. The worst outcome occurs when a second infection with a *different serotype* triggers antibody‑dependent enhancement (ADE).\n\n---\n\n## Diagnosis\n\n| Method | When It’s Useful |\n|--------|-------------------|\n| **Clinical** | Fever + characteristic signs, especially when travel history is relevant. |\n| **Rapid Diagnostic Test (RDT)** | Detects viral NS1 antigen (1–5 days of illness) or IgM/IgG antibodies (>5 days). |\n| **Serology (ELISA)** | IgM/IgG profile; IgG in secondary infection shows rapid rise. |\n| **PCR / RT‑PCR** | Detects viral RNA in first 5–7 days; useful in outbreak monitoring. |\n| **Virus isolation** | Rarely used clinically; for research. |\n| **Differential** | Malaria, chikungunya, Zika, typhoid, leptospirosis, influenza, COVID‑19, etc. |\n\n---\n\n## Prevention (Mosquito Control & Personal Measures)\n\n| Strategy | How to Implement |\n|----------|------------------|\n| **Vector control (community level)** | • Eliminate standing water (drain gutters, clean buckets) <br>• Use larvicides or biological controls (Bacillus thuringiensis) <br>• Source reduction campaigns <br>• Community fogging (in emergencies) |\n| **Personal protection** | • Wear long sleeves, long pants, use permethrin‑treated clothing <br>• Apply EPA‑registered repellents (DEET, picaridin, IR3535) <br>• Sleep under a fine‑mesh mosquito net <br>• Use window/door screens |\n| **Travel precautions** | • Check travel health advisories <br>• Plan accommodations with screened rooms <br>• Carry repellents<br>• Avoid peak mosquito activity (07:00‑09:00 h, 17:00‑19:00 h) |\n| **Community medicine** | • No vaccine available for general use (one licensed in Brazil – CYD‑Vax‑Care – with restrictions). |\n\n---\n\n## Management\n\n| Step | What to Do |\n|------|------------|\n| **Early recognition** | If fever + travel to endemic area: start monitoring, consider isolation in high‑risk areas. |\n| **Supportive care** | • Oral hydration (oral rehydration salts) <br>• Pain relief with acetaminophen/para‑acetaminophen (avoid NSAIDs/aspirin due to bleeding risk) |\n| **Monitoring** | • Vital signs every 6–12 h during the critical phase. <br>• Check hemoglobin/hematocrit, platelet count, serum electrolytes. <br>• Watch for warning signs: persistent vomiting, abdominal pain, lethargy, mucosal bleeding, rapid platelet drop, rising hematocrit → plasma leakage. |\n| **Fluid management** | • Start with isotonic crystalloids in the critical phase. <br>• Use balanced fluid resuscitation guided by urine output, blood pressure, and hematocrit. <br>• Avoid over‑aggressive fluid replacement – risk of pulmonary edema. |\n| **Pharmacologic** | • There is no antivirals or antibiotics that alter the viral course. <br>• Adjunctive steroids or IVIG: Not routinely recommended; considered only in severe immune‑mediated disease (rare) <br>• Emergency transfusion of platelets or fresh frozen plasma only if life‑threatening bleeding. |\n| **Follow‑up** | • After acute phase: re‐examination, monitoring for relapse, vaccination counseling, future travel risk. |\n\n---\n\n## Dengue Vaccination (CYD‑Vax‑Care / TAK-003)\n\n| Vaccine | Status | Key Points |\n|---------|--------|------------|\n| **CYD-TDV (Dengvaxia)** | WHO recommends only for individuals ≥ 9 y who have had a laboratory‑confirmed previous dengue infection and who live in areas with ongoing transmission. Not for seronegative persons (risk of severe dengue). |\n| **TAK‑003 (Takeda)** | Currently under review; presented improved safety profile and broader serotype coverage. Still limited by >1 year supply in some regions. |\n| **Future vaccines** | Several candidates (vaccine platforms: live‑attenuated, subunit, DNA, etc.) are in late-stage trials. |\n\n> **Bottom line:** Vaccination decisions should follow local guidelines and involve serostatus confirmation.\n\n---\n\n## Community & Global Response\n\n| Effort | Impact |\n|--------|--------|\n| **Integrated Vector Management (IVM)** | Combines chemical, biological, environmental, and community strategies; global cost‑effective. |\n| **Surveillance & Early Warning Systems** | Use GIS, syndromic data, and mosquito forecasting to trigger targeted interventions. |\n| **Travel advisories & preparedness** | Helps travelers plan and reduce risk. |\n| **Public Education** | Most cost‑effective way to reduce bites: increased repellent use, elimination of breeding sites, and rapid healthcare seeking. |\n\n---\n\n### Quick Checklist for Travelers\n\n1. **Before travel**  \n   - Check local dengue activity (CDC Travel, WHO maps).  \n   - Pack repellents, long‑sleeve clothing, respirator (for older adults).  \n2. **While traveling**  \n   - Apply repellent at least 30 min before going outdoors, reapply every 2 h or after swimming.  \n   - Inspect accommodations for screens, use mosquito nets.  \n   - Stay hydrated, avoid alcohol (which can worsen bleeding).  \n3. **After travel**  \n   - Monitor for fever >5 days after the trip: seek medical care promptly.  \n   - Keep a list of symptoms: sudden fever, headache, muscle/joint pain, rash.  \n\n---\n\n## Bottom Line\n\n- **Early detection and supportive care** are the cornerstones of dengue management.  \n- **Prevention** hinges on eliminating mosquito breeding sites and personal protection.  \n- **Vaccination** now offers limited, targeted options depending on serostatus.  \n- **Community and vector‑control measures** remain the most effective long‑term strategy.  \n\nFeel free to ask if you want deeper guidance on a specific aspect—clinical algorithms, laboratory interpretation, outbreak control, or patient education materials!",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "bd4aacec-638f-455e-b08f-571fec050517",
+    "user_id": "user",
+    "lang": "en",
+    "query": "hello",
+    "response": "Hello! How can I help you with health information today?",
+    "source": "kb",
+    "location": ""
+  },
+  {
+    "id": "2bccd713-1f5c-4a4a-b675-f8d82044c5a2",
+    "user_id": "user",
+    "lang": "en",
+    "query": "hi",
+    "response": "Hello! How can I help you today?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "482cbcf2-ddd0-4855-ad3c-f2a39ef3f553",
+    "user_id": "user",
+    "lang": "en",
+    "query": "hi baby",
+    "response": "Hey there! How can I help you today?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "c32f5efd-46ae-4539-bf76-2e6da052cfe9",
+    "user_id": "user",
+    "lang": "en",
+    "query": "i am not feeling well",
+    "response": "Hey there—I’m sorry to hear you’re not feeling great. How are you feeling right now? If you’re experiencing any specific symptoms (like fever, headache, fatigue, or anything that’s worrying you), let me know. I can offer some general tips for self‑care or help you figure out whether it might be worth checking in with a healthcare provider. If it’s a physical issue, staying hydrated, resting, and monitoring how you’re doing can help. If you’re feeling more mentally exhausted—tired of a situation, feeling down, anxious—I can suggest some quick grounding exercises or strategies to unwind. Just let me know what feels most useful for you right now.",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "5c05bb28-0cf5-48db-84f8-3fcffc3a02d0",
+    "user_id": "user",
+    "lang": "en",
+    "query": "symptoms headache , leg pain , hair loss , not sleeping well",
+    "response": "Headaches, leg pain, hair loss, and insomnia can stem from common factors such as dehydration, stress, sleep deprivation, vitamin‑D or iron deficiency, thyroid imbalance, or anemia. Muscle tension or nerve irritation often cause leg discomfort. Hair shedding may relate to hormonal shifts, nutritional gaps, or autoimmune thyroid disease. Poor sleep can amplify pain and hair loss, creating a vicious cycle. General strategies include staying hydrated, eating balanced meals rich in iron, B‑vitamins, & omega‑3s, practicing regular moderate exercise, establishing a consistent sleep schedule, limiting caffeine/alcohol, and reducing screen time before bed. If symptoms persist, worsen, or you’re concerned, please consult a primary care physician or relevant specialist for a personalized assessment.",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "6e26cc9e-f23f-4764-b13c-fc29a9e0bb84",
+    "user_id": "user",
+    "lang": "en",
+    "query": "kaise ho bhai",
+    "response": "मैं ठीक हूँ, धन्यवाद! आप कैसे हो, भाई? 😊",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "205cc339-63fe-44c3-bf63-e81697e16858",
+    "user_id": "user",
+    "lang": "en",
+    "query": "ନମସ୍କାର",
+    "response": "ନମସ୍କାର! ଆପଣ ଠିକ୍ ଅଛନ୍ତି କି?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "93d12ae8-c153-4330-a240-d8c12bc1566a",
+    "user_id": "user",
+    "lang": "en",
+    "query": "hello",
+    "response": "Hello! How can I help you with health information today?",
+    "source": "kb",
+    "location": ""
+  },
+  {
+    "id": "25c52672-34d4-4eff-88a5-cdb34528f9cd",
+    "user_id": "user",
+    "lang": "en",
+    "query": "i am not feeling well",
+    "response": "I’m sorry to hear that. How are you feeling right now? Are you experiencing any specific symptoms (like fever, cough, stomach upset, headache, etc.)? \n\nIf it’s a sudden or severe issue, or if you’re unsure, it’s usually safest to reach out to a healthcare professional or a trusted medical resource. In the meantime, here are a few general things that might help:\n\n| Symptom | Quick Self‑Care Tips | When to Seek Medical Help |\n|--------|----------------------|----------------------------|\n| Mild fever / fatigue | Rest plenty, stay hydrated, and drink warm fluids (tea, broth). | Fever > 103 °F (39.4 °C) that persists >48 h, or if you feel chest pain, shortness of breath, or confusion. |\n| Cough / sore throat | Gargle warm salt water, use honey‑lemon tea (if not pregnant or under 1 yr), keep throat moist. | Persistent cough that worsens, difficulty breathing, or swollen glands. |\n| Stomach upset (nausea, bloating) | Keep hydrated, eat bland foods (BRAT: bananas, rice, applesauce, toast). | Severe abdominal pain, vomiting that prevents you from keeping fluids, or blood in vomit/diarrhea. |\n| Headache / migraine | Dark, quiet room, gentle pressure at temples, OTC pain relievers (ibuprofen, acetaminophen). | Headache that’s sudden, severe, or accompanied by vision changes, stiff neck, or fever. |\n| General malaise | Sleep, gentle stretching or light walk if you can. | If you feel dizzy, faint, or this feels like a new or worsening health condition. |\n\n**Some general reminders:**\n\n- **Hydration** is key. Aim for at least 6–8 cups of water or clear fluids a day, more if you’re feverish or sweating.\n- **Rest** helps your immune system fight whatever’s going on.\n- **Keep track** of your symptoms: note when they started, any changes, or if anything feels worse.\n\nPlease remember that I’m not a medical professional. If you’re ever uncertain or the situation feels urgent, definitely call your doctor, urgent care, or, if it feels like a medical emergency, dial 911 (or your local emergency number).\n\nWould you like any specific information on home remedies, or anything else I can help with?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "2b278ca2-6729-4f45-ad85-9275b0960906",
+    "user_id": "user",
+    "lang": "en",
+    "query": "namaste",
+    "response": "Namaste! 🌸 How can I assist you today?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "794b5be8-e31d-4a62-a40d-0a3584f5f035",
+    "user_id": "user",
+    "lang": "en",
+    "query": "नमस्ते",
+    "response": "नमस्ते! कैसे हैं आप?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "fae68c35-4906-43c6-a630-a9fcbcda53b2",
+    "user_id": "user",
+    "lang": "en",
+    "query": "ନମସ୍କାର",
+    "response": "ନମସ୍କାର! କେମିତି ଅଛନ୍ତି?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "6bdb0afc-62e2-422a-bb1a-26dbef74bd26",
+    "user_id": "user",
+    "lang": "en",
+    "query": "hello",
+    "response": "Hello! How can I help you with health information today?",
+    "source": "kb",
+    "location": ""
+  },
+  {
+    "id": "9b586aa7-fe6e-470c-b2ac-543b88175449",
+    "user_id": "user",
+    "lang": "en",
+    "query": "kaise ho",
+    "response": "Main thik hoon, aap kaise ho?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "73c72efe-e3d1-4c90-b718-dc40cd553b21",
+    "user_id": "user",
+    "lang": "en",
+    "query": "hi",
+    "response": "Hi there! How can I help you today?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "7dc47c5a-9fe6-4d57-bf9d-6ff98314d682",
+    "user_id": "user",
+    "lang": "en",
+    "query": "namaste",
+    "response": "Namaste! 🌸 How can I help you today?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "2c396131-26a7-4a57-be79-c572c04aa9eb",
+    "user_id": "user",
+    "lang": "en",
+    "query": "नमस्ते",
+    "response": "नमस्ते! आप कैसे हैं?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "d677e8b3-1879-4a1d-94cc-723d8a229854",
+    "user_id": "user",
+    "lang": "en",
+    "query": "ନମସ୍କାର",
+    "response": "ନମସ୍କାର! ଆପଣଙ୍କୁ ଆଗତି ଜଣାଉଛି। ଆଜି ଆପଣଙ୍କ ଦିନ କେମିତି ଚାଲିଛି?",
+    "source": "llm",
+    "location": ""
+  },
+  {
+    "id": "a9d10da8-2466-4582-9e01-f1590fdf089d",
+    "user_id": "user",
+    "lang": "en",
+    "query": "i am not feeling well",
+    "response": "I’m really sorry to hear you’re not feeling well. 💙  It can be tough to deal with discomfort or uncertainty about what’s going on.  \n\nCould you tell me a bit more about what you’re experiencing—any specific symptoms, how long it’s been going on, or anything that makes it better or worse? Knowing a handful of details can help me better understand how you’re feeling and what steps might be useful right now.\n\nIn the meantime:\n\n- **If you’re feeling very unwell, dizzy, short of breath, or have any sudden severe symptoms, please consider calling your local emergency number or going to the nearest emergency department.**  \n- **If it’s a more general or chronic issue, a quick check‑in with a primary care provider or a telehealth appointment can help rule out anything serious and give you a clear plan.**  \n- **Rest, stay hydrated (even if you’re not eating much), and keep track of any changes so you can share them with a healthcare professional.**\n\nI’m here to listen as you explain your symptoms, and I’ll do my best to suggest supportive steps while keeping it clear that I’m not a substitute for a professional medical evaluation.",
+    "source": "llm",
+    "location": ""
+  }
+]

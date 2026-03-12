@@ -1,0 +1,118 @@
+version: "3.1"
+nlu:
+
+- intent: greet
+  examples: |
+    - hello
+    - hi
+    - hey
+    - नमस्ते
+    - हाय
+    - hey bro
+    - hello ji
+    - ନମସ୍କାର   # Odia
+    - hola       # common miss lang
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - अलविदा
+    - फिर मिलते हैं
+    - tata
+    - cya
+    - ଆସନ୍ତାକାଲି ମିଳିବା
+
+- intent: ask_symptoms
+  examples: |
+    - What are the symptoms of dengue?
+    - dengue ke lakshan kya hote hai
+    - डेंगू के लक्षण बताओ
+    - santro ki bimari ke lakshan kya (misspell)
+    - fever, body pain and rashes, kya ye dengue ho sakta hai?
+    - କାହାର ଲକ୍ଷଣ ଡ଼େଙ୍ଗୁ?
+    - malaria ke lakshan kya hote hai?
+    - chikungunya symptoms
+    - kya TB me khansi lagatar hoti hai?
+
+- intent: ask_prevention
+  examples: |
+    - How to prevent malaria?
+    - malaria se kaise bache
+    - मलेरिया रोकथाम बताओ
+    - bed net use karu? kya sahi hai
+    - chikungunya se bachne ka upay
+    - dengue prevention tips
+    - ପ୍ରତିରୋଧ କେମିତି କରିବେ?
+
+- intent: ask_vaccination_schedule
+  examples: |
+    - Vaccination schedule for child
+    - bacche ki vaccination schedule kya hai
+    - टीकाकरण का समय बताओ
+    - COVID vaccine next dose kab?
+    - polio drops kab milenge
+    - measles vaccination time batao
+    - child immunization schedule please
+
+- intent: ask_nearby_clinics
+  examples: |
+    - nearest clinic near me
+    - mere aas paas clinic kaha hai
+    - Najdi ki clinic odia: amara najdi re hospital kahin?
+    - clinic in 751024
+    - hospital near Bhubaneswar
+    - doctor ka address near me
+    - 100km ke andar health center
+
+- intent: ask_emergency
+  examples: |
+    - I need ambulance
+    - सिर में बहुत दर्द और vomiting, kya karu?
+    - emergency! breathing problem
+    - accident ho gaya, help karo
+    - patient unconscious, abhi kya kare
+    - CPR kaise kare?
+
+- intent: thanks
+  examples: |
+    - thanks
+    - धन्यवाद
+    - thanx
+    - thnx bro
+    - shukriya
+    - bahut dhanyavaad
+    - 🙏
+
+- intent: ask_general_health_tips
+  examples: |
+    - general health tips
+    - sehat kaise banaye rakhe
+    - fitness suggestions
+    - diet advice please
+    - Odisha climate me health tips
+    - healthy rehne ke upay
+
+- intent: ask_doctor_help
+  examples: |
+    - mujhe doctor se baat karni hai
+    - need doctor consultation
+    - doctor help please
+    - mujhe kis doctor ko dikhana chahiye
+    - online doctor available hai?
+
+- intent: ask_outbreak_alerts
+  examples: |
+    - dengue outbreak news
+    - malaria spread ho raha hai kya?
+    - Odisha me bimari ka alert
+    - nearby epidemic update
+    - sarkar ki taraf se health alert
+
+- intent: fallback
+  examples: |
+    - blah blah xyz qwerty (nonsense)
+    - ajkshd asdjh askjd
+    - mujhe samajh nahi aa raha
+    - ????
+    - nonsense text

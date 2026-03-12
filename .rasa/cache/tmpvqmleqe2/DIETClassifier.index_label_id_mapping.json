@@ -1,0 +1,14 @@
+{
+  "0": "ask_doctor_help",
+  "1": "ask_emergency",
+  "2": "ask_general_health_tips",
+  "3": "ask_nearby_clinics",
+  "4": "ask_outbreak_alerts",
+  "5": "ask_prevention",
+  "6": "ask_symptoms",
+  "7": "ask_vaccination_schedule",
+  "8": "fallback",
+  "9": "goodbye",
+  "10": "greet",
+  "11": "thanks"
+}

@@ -1,0 +1,61 @@
+version: "3.1"
+
+stories:
+
+- story: happy path symptoms
+  steps:
+  - action: action_detect_language
+  - intent: ask_symptoms
+  - action: action_handle_query
+  - action: action_voice_tts
+  - action: action_proactive_monitor
+
+- story: vaccination info
+  steps:
+  - action: action_detect_language
+  - intent: ask_vaccination_schedule
+  - action: action_handle_query
+  - action: action_proactive_monitor
+
+- story: nearby clinics info
+  steps:
+  - action: action_detect_language
+  - intent: ask_nearby_clinics
+  - action: action_handle_query
+  - action: action_send_sms_whatsapp
+  - action: action_proactive_monitor
+
+- story: general health tips
+  steps:
+  - action: action_detect_language
+  - intent: ask_general_health_tips
+  - action: action_handle_query
+  - action: action_proactive_monitor
+
+- story: doctor help
+  steps:
+  - action: action_detect_language
+  - intent: ask_doctor_help
+  - action: action_handle_query
+  - action: action_proactive_monitor
+
+- story: emergency query
+  steps:
+  - action: action_detect_language
+  - intent: ask_emergency
+  - action: action_handle_query
+  - action: action_proactive_monitor
+
+- story: outbreak alerts
+  steps:
+  - action: action_detect_language
+  - intent: ask_outbreak_alerts
+  - action: action_handle_query
+  - action: action_proactive_monitor
+
+- story: fallback path
+  steps:
+  - action: action_detect_language
+  - intent: nlu_fallback
+  - action: action_default_fallback
+  - action: action_proactive_monitor

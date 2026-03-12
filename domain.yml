@@ -1,0 +1,73 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_symptoms
+  - ask_prevention
+  - ask_vaccination_schedule
+  - ask_nearby_clinics
+  - report_outbreak_like_queries
+  - ask_general_health_tips
+  - ask_doctor_help
+  - ask_outbreak_alerts
+  - ask_emergency
+  - thanks
+  - fallback
+  - nlu_fallback   # Rasa ka built-in fallback intent
+
+entities:
+  - disease
+  - location
+  - date
+
+slots:
+  user_language:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: custom
+  last_location:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: custom
+  region:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: custom
+
+responses:
+  utter_greet:
+    - text: |
+        {{response_text}}
+  utter_goodbye:
+    - text: |
+        {{response_text}}
+  utter_default:
+    - text: |
+        {{response_text}}
+  utter_ask_location:
+    - text: |
+        {{response_text}}
+  utter_vaccination_info:
+    - text: |
+        {{response_text}}
+  utter_symptoms_info:
+    - text: |
+        {{response_text}}
+  utter_prevention_info:
+    - text: |
+        {{response_text}}
+  utter_nearby_clinics:
+    - text: |
+        {{response_text}}
+
+actions:
+  - action_default_fallback
+  - action_handle_query
+  - action_send_sms_whatsapp
+  - action_detect_language
+  - action_voice_tts
+  - action_proactive_monitor   # proactive monitoring added
